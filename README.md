@@ -18,7 +18,11 @@
 
 ### 👋 About Me
 
-I'm a **Data Engineer / Data Analyst with 2+ years of experience** building batch and streaming ETL/ELT pipelines, cloud data warehouses, and analytics-ready datasets across healthcare, logistics, manufacturing, and public-sector domains.
+### Building Reliable Data Pipelines & Analytics-Ready Platforms
+ 
+I'm Rakshith, a **Data Engineer** from Northeastern University, passionate about building **scalable ETL/ELT pipelines**, **streaming architectures**, and **cloud data warehouses** for real-world analytics.
+ 
+From engineering **Kafka + Spark Structured Streaming pipelines** to architecting **Medallion (Bronze/Silver/Gold) lakehouses on Databricks and Snowflake**, I work across **cloud platforms** (AWS, Azure), **data warehousing**, and **BI systems** to turn raw, messy data into decision-ready insights.
 
 **What I bring to a team:**
 - 🏗️ **Pipeline design** — Medallion (Bronze/Silver/Gold) architectures on Databricks & Snowflake, orchestrated with Airflow and dbt
@@ -73,32 +77,6 @@ I'm a **Data Engineer / Data Analyst with 2+ years of experience** building batc
 </p>
 
 ---
-
-D
-[![](https://raw.githubusercontent.com/RakshithNarayanaswamy/RakshithNarayanaswamy/main/assets/greetings.gif)](https://github.com/RakshithNarayanaswamy)
- 
-### Building Reliable Data Pipelines & Analytics-Ready Platforms
- 
-I'm Rakshith, a **Data Engineer** from Northeastern University, passionate about building **scalable ETL/ELT pipelines**, **streaming architectures**, and **cloud data warehouses** for real-world analytics.
- 
-From engineering **Kafka + Spark Structured Streaming pipelines** to architecting **Medallion (Bronze/Silver/Gold) lakehouses on Databricks and Snowflake**, I work across **cloud platforms** (AWS, Azure), **data warehousing**, and **BI systems** to turn raw, messy data into decision-ready insights.
- 
-## My Skill Set
- 
-**Data Engineering**
-[Python](https://www.python.org/) [SQL](https://en.wikipedia.org/wiki/SQL) [Apache Spark](https://spark.apache.org/) [Apache Kafka](https://kafka.apache.org/) [Airflow](https://airflow.apache.org/) [dbt](https://www.getdbt.com/) [Scala](https://www.scala-lang.org/)
- 
-**Cloud & Warehousing**
-[AWS](https://aws.amazon.com/) [Azure](https://azure.microsoft.com/) [Snowflake](https://www.snowflake.com/) [Databricks](https://www.databricks.com/) [Delta Lake](https://delta.io/) [PostgreSQL](https://www.postgresql.org/)
- 
-**BI & Visualization**
-[Power BI](https://powerbi.microsoft.com/) [Tableau](https://www.tableau.com/) [Alteryx](https://www.alteryx.com/) [ER/Studio](https://www.idera.com/er-studio-data-architect-tool)
- 
-**DevOps & Tools**
-[Docker](https://www.docker.com/) [Git](https://github.com/) [GitHub Actions](https://github.com/features/actions) [Kubernetes](https://kubernetes.io/)
- 
-**AI/ML**
-[scikit-learn](https://scikit-learn.org/) [LangChain](https://www.langchain.com/) [Claude API](https://www.anthropic.com/) [Groq](https://groq.com/)
  
 ## Featured Projects
  
