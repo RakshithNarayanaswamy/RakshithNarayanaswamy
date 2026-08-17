@@ -1,4 +1,4 @@
-<h1 align="center">👋 Rakshith Narayanaswamy</h1>
+<h1 align="center">Rakshith Narayanaswamy</h1>
 <h3 align="center">Data & AI Engineer | Analytics Engineer | Data Analyst</h3>
 <h3 align="center">ETL, Streaming & Cloud Data Pipelines</h3>
 
