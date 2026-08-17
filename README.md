@@ -124,12 +124,16 @@ Cost-efficient support pipeline (≤2 LLM calls/request): 1 LLM classifier + det
 - **Tech**: Python, Flask, scikit-learn, TF-IDF
 - **Features**: Deterministic routing, per-agent cost & success-rate metrics
 - **Deployment**: Flask web UI + CLI
+
 <details>
 <summary><b>Team / collaborative projects</b></summary>
-<br>
-- **Alexander Elder AI Assistant** — RAG chatbot + Triple Screen trading strategy backtester. *(LangChain, Chroma, Groq Llama 3.1, Streamlit)*
-- **CareSync** — Insurance management platform with appointment booking and a WHO outbreak tracker. *(Team capstone, Northeastern INFO 6150)*
+<ul>
+<li><b>Alexander Elder AI Assistant</b> — RAG chatbot + Triple Screen trading strategy backtester. <i>(LangChain, Chroma, Groq Llama 3.1, Streamlit)</i></li>
+<li><b>CareSync</b> — Insurance management platform with appointment booking and a WHO outbreak tracker. <i>(Team capstone, Northeastern INFO 6150)</i></li>
+</ul>
 </details>
+
+
 Connect with me
  
 [![github](https://img.shields.io/badge/github-%23242929.svg?&style=for-the-badge&logo=github&logoColor=white)](https://github.com/RakshithNarayanaswamy)
